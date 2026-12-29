@@ -2,3 +2,11 @@ venv/
 .env
 __pycache__/
 *.pyc
+# API secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/

@@ -7,3 +7,7 @@ shap
 praw
 plotly
 mlflow
+google-genai
+python-dotenv
+streamlit
+plotly
